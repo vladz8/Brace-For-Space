@@ -4,8 +4,8 @@ using UnityEngine;
 public class CameraFollow : MonoBehaviour
 {
     public Transform target; // the object to follow, drag Ship onto this box in the Inspector (like passing an object reference in Python)
-    public float tiltAngle = 55f; // how far the camera looks down, in degrees (0 = straight ahead, 90 = straight down)
-    public float distance = 20f; // how far the camera sits from the ship along its line of sight, bigger = zoomed out
+    public float tiltAngle = 60f; // how far the camera looks down, in degrees (0 = straight ahead, 90 = straight down)
+    public float distance = 40f; // how far the camera sits from the ship along its line of sight, bigger = zoomed out
 
     // Called by Unity every frame AFTER all Update and FixedUpdate calls, so the ship has already moved and the camera never lags a step behind
     void LateUpdate()
